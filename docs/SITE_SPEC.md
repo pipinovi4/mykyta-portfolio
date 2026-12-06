@@ -40,7 +40,7 @@ Engineering credibility takes priority over generic freelance marketing.
 
 - `/` — homepage
 - `/work` — selected project catalog
-- `/work/fincontrol` — FinControl case study
+- `/work/credit-operations-platform` — Credit Operations Platform case study
 - `/work/backprop-lab` — BackpropLab case study
 - `/work/pipcore` and `/work/backproplab` — legacy redirects
 - `/work/cloudflare-edge-guard` — Cloudflare Edge Guard case study
@@ -64,7 +64,7 @@ Expose role, positioning statement, primary stack, and actions immediately. Prim
 
 ### Selected Work
 
-FinControl, BackpropLab, Cloudflare Edge Guard, and Ubuntu VPS Bootstrap have dedicated case-study routes. Cards show type, summary, evidence, source availability, and stack without logo walls.
+Credit Operations Platform, BackpropLab, Cloudflare Edge Guard, and Ubuntu VPS Bootstrap have dedicated case-study routes. Cards show type, summary, evidence, source availability, and stack without logo walls.
 
 ### Engineering Profile / About
 

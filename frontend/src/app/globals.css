@@ -236,7 +236,7 @@ footer[data-framer-name="Footer"] [data-framer-name="Back to top"] {
   #main section .framer-1rl0l8 { height: auto; min-height: 260px; aspect-ratio: 4 / 3; }
   #main section .framer-1c29f79 { width: 100%; }
   #main section .framer-qkyjbq { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-  #main #work :is([data-framer-name="FinControl media — screenshot or walkthrough"], [data-framer-name="SignalDesk development status"], [data-framer-name="Wizard Engine overview"]) {
+  #main #work :is([data-framer-name="Credit Operations media — screenshot or walkthrough"], [data-framer-name="SignalDesk development status"], [data-framer-name="Wizard Engine overview"]) {
     flex: none;
     width: 100%;
     height: auto;

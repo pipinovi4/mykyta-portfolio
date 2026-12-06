@@ -71,10 +71,10 @@ export const profile = {
 export const projects: readonly Project[] = [
   {
     index: "01",
-    title: "FinControl",
-    slug: "fincontrol",
+    title: "Credit Operations Platform",
+    slug: "credit-operations-platform",
     kind: "Credit operations and workflow platform",
-    status: "Private product",
+    status: "Production / anonymized source",
     statusTone: "production",
     lifecycle: "Application → data → operations",
     summary:
@@ -82,15 +82,16 @@ export const projects: readonly Project[] = [
     stack: ["FastAPI", "PostgreSQL", "SQLAlchemy", "Alembic", "Next.js", "RabbitMQ", "Telegram Bot", "MinIO", "Docker", "GitHub Actions"],
     scope: ["Backend architecture", "REST API and RBAC", "Relational data model", "External integrations", "Operational frontend", "Deployment automation"],
     featured: true,
-    imageSrc: "/media/projects/fincontrol/login.png",
-    imageAlt: "FinControl account sign-in interface",
+    imageSrc: "/media/projects/credit-operations-platform/login.png",
+    imageAlt: "Credit Operations Platform account sign-in interface",
     mediaLabel: "Real product interface",
-    repositoryLabel: "Private source",
+    repositoryUrl: "https://github.com/pipinovi4/credit-operations-platform",
+    repositoryLabel: "View source",
     gallery: [
       {
-        src: "/media/projects/fincontrol/login.png",
-        alt: "FinControl account sign-in screen with email and password fields",
-        caption: "FinControl web dashboard — account sign-in interface captured from the application.",
+        src: "/media/projects/credit-operations-platform/login.png",
+        alt: "Credit Operations Platform account sign-in screen with email and password fields",
+        caption: "Web dashboard — account sign-in interface captured from the production application.",
       },
     ],
   },

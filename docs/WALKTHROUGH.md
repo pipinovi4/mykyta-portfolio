@@ -14,7 +14,7 @@ Use this guide to record a natural 90–120 second English introduction after th
 
 > Hi, I’m Mykyta Bozhenko. I’m a Python backend and software engineer focused on APIs, data models, business workflows, and the infrastructure needed to run them reliably.
 >
-> This portfolio highlights four projects. FinControl is a private credit-operations platform built around FastAPI, PostgreSQL, role-based access, a Next.js dashboard, a Telegram application workflow, RabbitMQ, and object storage. The case study explains the architecture and shows a real interface without exposing customer data or private source code.
+> This portfolio highlights four projects. Credit Operations Platform is a production credit-operations system, published as an anonymized public version, built around FastAPI, PostgreSQL, role-based access, a Next.js dashboard, a Telegram application workflow, RabbitMQ, and object storage. The case study explains the architecture and shows a real interface without exposing customer data or private source code.
 >
 > BackpropLab is a public C++17 project where I implemented custom tensors, manual forward and backward passes, optimizers, and experimental attention components. I use it to explore what machine-learning frameworks do below their high-level APIs, and I document the parts that are still experimental.
 >
@@ -28,7 +28,7 @@ Use this guide to record a natural 90–120 second English introduction after th
 
 1. Start on the hero and pause briefly on the role and core stack.
 2. Scroll to Selected Work while introducing the four projects.
-3. Open FinControl and show the architecture, responsibilities, and private-source note.
+3. Open Credit Operations Platform and show the architecture, responsibilities, and the link to its anonymized source.
 4. Open BackpropLab, then switch briefly to its GitHub repository.
 5. Show the two infrastructure projects and their public-source links.
 6. Return to the portfolio, mention the deployment stack, and finish on Contact.

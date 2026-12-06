@@ -25,12 +25,12 @@ The primary positioning is backend engineering: API design, relational data, bus
 
 ## Selected projects
 
-### FinControl
+### Credit Operations Platform
 
-- **Route:** `/work/fincontrol`
-- **Status:** Private product
-- **Evidence:** Sanitized local code review and a real sign-in interface capture
-- **Public source:** None
+- **Route:** `/work/credit-operations-platform`
+- **Status:** Production system, anonymized source published
+- **Evidence:** Anonymized public repository with a demo dataset and a real sign-in interface capture
+- **Public source:** https://github.com/pipinovi4/credit-operations-platform (anonymized)
 - **Verified scope:** FastAPI API, PostgreSQL, SQLAlchemy, Alembic, role-based access, Next.js dashboard, Telegram workflow, RabbitMQ notifications, S3-compatible storage, Docker delivery
 
 The case study may describe architecture and responsibilities, but it must not expose customer data, production credentials, private source URLs, or unsupported business results.

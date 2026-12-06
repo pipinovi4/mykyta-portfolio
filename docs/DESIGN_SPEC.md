@@ -118,4 +118,4 @@ No excessive glassmorphism, unrelated accents, random neon gradients, logo walls
 
 ## 13. Initial review checkpoint
 
-Before expanding the homepage, review the Header, Hero, and first FinControl card at 360px, a representative tablet width, and 1440px; also verify keyboard navigation and reduced-motion mode. Tune the system here before propagating it across all sections and case studies.
+Before expanding the homepage, review the Header, Hero, and first Credit Operations Platform card at 360px, a representative tablet width, and 1440px; also verify keyboard navigation and reduced-motion mode. Tune the system here before propagating it across all sections and case studies.

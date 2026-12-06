@@ -120,7 +120,7 @@ export default function Home() {
             </div>
             <div className="framer-t0kvgl" data-framer-name="Featured project">
               <article className="framer-1zsqpk" data-framer-name="Featured project entry">
-                <div className="framer-14qpcjm" data-border="true" data-framer-name="FinControl media — screenshot or walkthrough">
+                <div className="framer-14qpcjm" data-border="true" data-framer-name="Credit Operations media — screenshot or walkthrough">
                   <div className="framer-sw07qv" data-framer-name="Product media placeholder">
                     <div className="framer-pgjw91" data-framer-name="Media placeholder notice" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
                       <p className="framer-text framer-styles-preset-4elnqh" data-styles-preset="QNRP3LWP7" dir="auto" style={{"--framer-text-alignment":"center"} as CSSProperties}>
@@ -168,14 +168,14 @@ export default function Home() {
                         {homepageCopy["project-technologies-4"]}
                       </p>
                     </div>
-                    <ProjectActions projectSlug="fincontrol" />
+                    <ProjectActions projectSlug="credit-operations-platform" />
                   </div>
                 </div>
               </article>
             </div>
             <div className="framer-qkyjbq" data-border="true" data-framer-name="Infrastructure projects">
               <article className="framer-1ooyju" data-framer-name="Featured project entry">
-                <div className="framer-q32ivi" data-border="true" data-framer-name="FinControl media — screenshot or walkthrough">
+                <div className="framer-q32ivi" data-border="true" data-framer-name="Credit Operations media — screenshot or walkthrough">
                   <div className="framer-ijahhb" data-framer-name="Product media placeholder">
                     <div className="framer-uzm912" data-framer-name="Media placeholder notice" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
                       <p className="framer-text framer-styles-preset-4elnqh" data-styles-preset="QNRP3LWP7" dir="auto" style={{"--framer-text-alignment":"center"} as CSSProperties}>
@@ -223,7 +223,7 @@ export default function Home() {
                 </div>
               </article>
               <article className="framer-1ooyju" data-framer-name="Featured project entry">
-                <div className="framer-q32ivi" data-border="true" data-framer-name="FinControl media — screenshot or walkthrough">
+                <div className="framer-q32ivi" data-border="true" data-framer-name="Credit Operations media — screenshot or walkthrough">
                   <div className="framer-ijahhb" data-framer-name="Product media placeholder">
                     <div className="framer-uzm912" data-framer-name="Media placeholder notice" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
                       <p className="framer-text framer-styles-preset-4elnqh" data-styles-preset="QNRP3LWP7" dir="auto" style={{"--framer-text-alignment":"center"} as CSSProperties}>
@@ -329,7 +329,7 @@ export default function Home() {
             </div>
             <div className="framer-jfov8q" data-framer-name="Engineering lab project">
               <article className="framer-18hqajh" data-border="true" data-framer-name="Featured project entry">
-                <div className="framer-4e3n5s" data-border="true" data-framer-name="FinControl media — screenshot or walkthrough">
+                <div className="framer-4e3n5s" data-border="true" data-framer-name="Credit Operations media — screenshot or walkthrough">
                   <div className="framer-lci64e" data-framer-name="Product media placeholder">
                     <div className="framer-1793fcb" data-framer-name="Media placeholder notice" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
                       <p className="framer-text framer-styles-preset-4elnqh" data-styles-preset="QNRP3LWP7" dir="auto" style={{"--framer-text-alignment":"center"} as CSSProperties}>

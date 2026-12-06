@@ -21,7 +21,7 @@ This repository intentionally contains no application backend, database, CMS, or
 
 | Project | Focus | Evidence |
 | --- | --- | --- |
-| FinControl | FastAPI, PostgreSQL, role-based workflows, Telegram, RabbitMQ, object storage | Private product; the portfolio uses a sanitized implementation review and a real interface capture |
+| Credit Operations Platform | FastAPI, PostgreSQL, role-based workflows, Telegram, RabbitMQ, object storage | Production system; anonymized source at github.com/pipinovi4/credit-operations-platform |
 | [BackpropLab](https://github.com/pipinovi4/backprop-lab-cpp) | C++17 tensors, explicit gradients, optimizers, and experimental Transformer components | Public source, tests, examples, and documented limitations |
 | [Cloudflare Edge Guard](https://github.com/pipinovi4/cloudflare-edge-guard) | Defensive Bash automation for Nginx and UFW behind Cloudflare | Public source and 19 Bats tests, verified 2026-09-04 |
 | [Ubuntu VPS Bootstrap](https://github.com/pipinovi4/ubuntu-vps-bootstrap) | Guarded Ubuntu provisioning and Docker Compose deployment | Public source and 16 Bats tests, verified 2026-09-04 |
