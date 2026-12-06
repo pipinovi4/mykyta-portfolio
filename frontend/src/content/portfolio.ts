@@ -59,7 +59,7 @@ export const profile = {
   business: {
     name: "Mykyta Bozhenko IT & Delivery",
     location: "Kraków, Poland",
-    availability: "Remote worldwide",
+    availability: "Remote in Europe and the US (EU/US hours)",
     timezone: "CET / CEST",
     nip: "6793345196",
     regon: "543036138",
