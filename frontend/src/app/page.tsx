@@ -642,7 +642,7 @@ export default function Home() {
                 </div>
                 <div className="framer-47cqej" data-framer-name="LinkedIn" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
                   <p className="framer-text framer-styles-preset-1r4sqw4" data-styles-preset="oeSWK47RC" dir="auto">
-                    <a className="framer-text framer-styles-preset-18658i3" data-styles-preset="EnWmHBkBQ" href="https://www.linkedin.com/in/mykyta-bozhenko-1b0663426/" target="_blank" rel="noreferrer">
+                    <a className="framer-text framer-styles-preset-18658i3" data-styles-preset="EnWmHBkBQ" href="https://www.linkedin.com/in/mykyta-bozhenko/" target="_blank" rel="noreferrer">
                       {homepageCopy["linkedin"]}
                     </a>
                   </p>
@@ -685,7 +685,7 @@ export default function Home() {
             </div>
             <div className="framer-rthgdr" data-framer-name="LinkedIn" data-framer-component-type="RichTextContainer" style={{"transform":"none"} as CSSProperties}>
               <p className="framer-text framer-styles-preset-1r4sqw4" data-styles-preset="oeSWK47RC" dir="auto">
-                <a className="framer-text framer-styles-preset-18658i3" data-styles-preset="EnWmHBkBQ" href="https://www.linkedin.com/in/mykyta-bozhenko-1b0663426/" target="_blank" rel="noreferrer">
+                <a className="framer-text framer-styles-preset-18658i3" data-styles-preset="EnWmHBkBQ" href="https://www.linkedin.com/in/mykyta-bozhenko/" target="_blank" rel="noreferrer">
                   {homepageCopy["linkedin-2"]}
                 </a>
               </p>
